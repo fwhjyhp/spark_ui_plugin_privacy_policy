@@ -1,0 +1,2 @@
+# spark_ui_plugin_privacy_policy
+插件隐私权政策披露
